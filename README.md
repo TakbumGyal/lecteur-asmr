@@ -6,3 +6,5 @@ Aucun compte, aucune donnée envoyée : favoris et liens restent dans ton naviga
 `index.html` : la page. `videos.js` : la liste. Ouvrir une vidéo précise : `#v=IDENTIFIANT`.
 
 En ligne : https://takbumgyal.github.io/lecteur-asmr/ (branche `gh-pages`). Mettre à jour : `git push origin main main:gh-pages`.
+
+`fond.webp` et `fond-tel.webp` : le décor, image créée par IA.
