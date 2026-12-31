@@ -8,3 +8,5 @@ Aucun compte, aucune donnée envoyée : favoris et liens restent dans ton naviga
 En ligne : https://takbumgyal.github.io/lecteur-asmr/ (branche `gh-pages`). Mettre à jour : `git push origin main main:gh-pages`.
 
 `fond.webp` et `fond-tel.webp` : le décor, image créée par IA.
+
+`#fond` : le décor animé seul, à utiliser comme fond d’écran (Plash sur Mac).
