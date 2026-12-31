@@ -3,26 +3,26 @@
 <style>
 :root{color-scheme:dark;--bg:#0d0c16;--card:rgba(16,14,28,.8);--ink:#f1eef8;--mute:#c3bdd6;--bleu:#e3bdf0;--sur:#1d1230;--trait:rgba(255,255,255,.14);--champ:#9a92b5}
 *{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,"Segoe UI",sans-serif}
-header{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 16px;font-weight:700}header b{margin-right:auto;font-size:18px;text-shadow:0 1px 6px #000}header button{background:var(--card);backdrop-filter:blur(12px)}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 16px;font-weight:700}header b{margin-right:auto;font-size:18px;text-shadow:0 1px 6px #000}header button{background:var(--card);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
 /* le décor : même cadrage que l'image, pour poser la lumière et les pétales au bon endroit */
 #decor{position:fixed;inset:0;overflow:hidden;z-index:-1;pointer-events:none}.sc{--a:1.7778;position:absolute;left:50%;top:50%;translate:-50% -50%;width:max(100vw,100vh*var(--a));aspect-ratio:var(--a)}.sc img{width:100%;height:100%;display:block}
-.lum{position:absolute;left:4%;top:28%;width:42%;height:66%;background:radial-gradient(closest-side,rgba(255,190,95,.3),transparent);mix-blend-mode:screen}
+.lum{position:absolute;left:4%;top:28%;width:42%;height:66%;background:radial-gradient(closest-side,rgba(255,190,95,.3),transparent)}
 .vi{position:absolute;overflow:hidden;top:0;height:59%}.v1{left:31.5%;width:21.700%}.v2{left:55.800%;width:16.500%}.vi i{position:absolute;top:-4%;width:.62%;min-width:7px;aspect-ratio:1.5;border-radius:80% 20% 80% 20%;background:linear-gradient(120deg,#f3cfe6,#b98fc6);opacity:0}
 @media(prefers-reduced-motion:no-preference){body.anim .lum{animation:lu 7s ease-in-out infinite}body.anim .vi i{animation:pe var(--t) linear var(--d) infinite}}
 @keyframes lu{0%,100%{opacity:.75}38%{opacity:1}52%{opacity:.86}70%{opacity:.97}}
 @keyframes pe{0%{opacity:0;transform:translate(0,0) rotate(0)}8%{opacity:.85}50%{transform:translate(var(--x),30vh) rotate(200deg) rotateX(50deg)}92%{opacity:.8}100%{opacity:0;transform:translate(calc(var(--x)*-.3),62vh) rotate(420deg)}}
 /* le chat respire : une copie de l'image, masquée autour de lui, qui se gonfle à peine */
-.chat{position:absolute;inset:0;background:url(fond.webp) 0 0/100% 100%;-webkit-mask:radial-gradient(9.500% 9% at 18.300% 59.500%,#000 62%,transparent);mask:radial-gradient(9.500% 9% at 18.300% 59.500%,#000 62%,transparent);transform-origin:18% 66.500%}
-.lune{position:absolute;left:62.500%;top:-2%;width:14%;aspect-ratio:1;background:radial-gradient(closest-side,rgba(205,215,255,.34),transparent);mix-blend-mode:screen}
+.chat{position:absolute;left:5%;top:48%;width:27%;height:23%;background:url(fond.webp) 6.849% 62.338%/370.370% 434.783%;-webkit-mask:radial-gradient(35.200% 39.100% at 49.300% 50%,#000 62%,transparent);mask:radial-gradient(35.200% 39.100% at 49.300% 50%,#000 62%,transparent);transform-origin:48.100% 80.400%}
+.lune{position:absolute;left:62.500%;top:-2%;width:14%;aspect-ratio:1;background:radial-gradient(closest-side,rgba(205,215,255,.34),transparent)}
 .vi u{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;box-shadow:0 0 5px 1px #cfd8ff;opacity:.15}
 @media(prefers-reduced-motion:no-preference){body.anim .chat{animation:ch 4.8s ease-in-out infinite}body.anim .lune{animation:lu 11s ease-in-out infinite}body.anim .vi u{animation:et var(--t) ease-in-out var(--d) infinite}}
 @keyframes ch{0%,100%{transform:none}45%{transform:scale(1.007,1.026)}}@keyframes et{0%,100%{opacity:.08}50%{opacity:.95}}
 /* #fond : le décor seul, pour un fond d'écran */
-body.fond header,body.fond main{display:none}
+body.fond header,body.fond main{display:none}body.fond .vi i:nth-of-type(n+8){display:none}
 /* ambiance : on ne garde que l'image et une petite vidéo */
 body.amb main{display:block;padding:0}body.amb .d,body.amb #lien,body.amb .g .l,body.amb #msg:empty{display:none}body.amb .g{position:fixed;right:20px;bottom:20px;top:auto;width:min(380px,calc(100vw - 40px));padding:8px}body.amb h1{font-size:14px;margin:8px 4px 2px}
 main{max-width:1240px;margin:auto;padding:16px;display:grid;grid-template-columns:minmax(0,1.7fr) minmax(300px,1fr);gap:16px;align-items:start}
-.g{position:sticky;top:16px;min-width:0}.c{background:var(--card);backdrop-filter:blur(14px);border:1px solid var(--trait);border-radius:12px;padding:14px}
+.g{position:sticky;top:16px;min-width:0}.c{background:var(--card);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--trait);border-radius:12px;padding:14px}
 #ecran{aspect-ratio:16/9;background:#000;border-radius:6px;overflow:hidden;display:grid;place-items:center;color:#fff;text-align:center}#ecran iframe{width:100%;height:100%;border:0;display:block}#ecran p{padding:20px;margin:0}
 h1{font-size:18px;margin:12px 0 8px;overflow-wrap:anywhere}.l{display:flex;flex-wrap:wrap;gap:8px}
 button,.b{font:inherit;font-size:15px;min-height:40px;padding:0 14px;border-radius:4px;border:1px solid var(--bleu);background:transparent;color:var(--bleu);cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
